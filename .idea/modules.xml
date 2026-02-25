@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/CAU1/CAU1.iml" filepath="$PROJECT_DIR$/CAU1/CAU1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CAU1.2/CAU1.2.iml" filepath="$PROJECT_DIR$/CAU1.2/CAU1.2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CAU2/CAU2.iml" filepath="$PROJECT_DIR$/CAU2/CAU2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CAU2.2/CAU2.2.iml" filepath="$PROJECT_DIR$/CAU2.2/CAU2.2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/CAU3/CAU3.iml" filepath="$PROJECT_DIR$/CAU3/CAU3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/HN_K24_CNTT3_HoangNguyenDuc_002.iml" filepath="$PROJECT_DIR$/.idea/HN_K24_CNTT3_HoangNguyenDuc_002.iml" />
+    </modules>
+  </component>
+</project>
